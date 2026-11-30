@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "394802163154",
+    "firebase_url": "https://letsgo-d4ce7-default-rtdb.firebaseio.com",
+    "project_id": "letsgo-d4ce7",
+    "storage_bucket": "letsgo-d4ce7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:394802163154:android:ec0873e8ba6da2ab666c0b",
+        "android_client_info": {
+          "package_name": "edu.uga.cs.letsgo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDi8l00u-dnZPqY2mrKEWyY9vFL2DQ69E4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
